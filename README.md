@@ -5,7 +5,7 @@
 
 CS @ Duke · AI/ML research & engineering · Houston, TX / Durham, NC
 
-I'm currently a research fellow at [SPAR](https://sparai.org/), where I'm working on extending multi-agent science. 
+I'm currently a research fellow at [SPAR](https://sparai.org/), where I'm working on agentic value leakage. 
 
 Previously, I've worked on utilizing DSPy GEPA (an automatic, reflective prompt optimizer) at [Lucidic AI (YC W25)](https://lucidic.ai/), as well as building healthcare agents for clinics at [MedArise](https://medarise.com/). I also operate [DebateAI](https://debateai.dev), a free AI debate assistant used by hundreds of students across the country.
 
