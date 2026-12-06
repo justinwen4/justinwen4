@@ -3,13 +3,12 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/justinwen4)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:justin.wen@duke.edu)
 
-CS @ Duke · AI/ML research & engineering · Houston, TX / Durham, NC
+CS @ Duke · AI/ML research & engineering · Houston, TX / Durham, NC · [justinwen.com](justinwen.com)
 
 I'm currently a research fellow at [SPAR Research](https://sparai.org/), where I'm working on investigating agentic value leakage. 
 
 Previously, I've worked on DSPy GEPA (an automatic, reflective prompt optimizer) at [Lucidic AI (YC W25)](https://lucidic.ai/), as well as building healthcare agents for clinics at [MedArise](https://medarise.com/).
 
-Check out more at justinwen.com
 ---
 
 ## Skills
