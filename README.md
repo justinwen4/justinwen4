@@ -55,6 +55,6 @@ Previously, I've worked on DSPy GEPA (an automatic, reflective prompt optimizer)
 
 ## Contact
 
-Happy to discuss machine learning research or interesting philosophical takes!
+Happy to discuss anything interesting!
 
 [LinkedIn](https://linkedin.com/in/justinwen4) · justin.wen@duke.edu
